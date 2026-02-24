@@ -1,0 +1,122 @@
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    background: #ffffff;
+    width: 420px;
+    padding: 25px;
+    border-radius: 12px; /* smaller border */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+h2 {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* ===== FORM INPUTS ===== */
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px; /* smaller */
+    border: 0.8px solid #ccc; /* thin border */
+    outline: none;
+    transition: 0.3s;
+}
+
+.form input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 6px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #28a745, #20c997);
+    color: white;
+    border: none;
+    border-radius: 8px; /* smaller */
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}
+
+/* ===== SUMMARY SECTION ===== */
+.summary {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.summary p {
+    margin: 6px 0;
+    font-weight: 500;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar {
+    background: #e9ecef;
+    height: 18px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#calorieProgress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border-radius: 8px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* ===== WORKOUT LIST ===== */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f1f3f5;
+    padding: 9px;
+    border-radius: 8px;
+    margin: 6px 0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+ul li:hover {
+    background: #e2e6ea;
+    transform: translateX(4px);
+}
